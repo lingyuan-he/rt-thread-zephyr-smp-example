@@ -1,0 +1,7 @@
+sample:
+  description: SMP IRQ latency test on Raspberry 4B
+  name: SMP IRQ latency
+common:
+  tags: SMP
+  integration_platforms:
+    - rpi_4b

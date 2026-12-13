@@ -1,0 +1,7 @@
+sample:
+  description: SMP preemption latency test on Raspberry 4B
+  name: SMP preemption latency
+common:
+  tags: SMP
+  integration_platforms:
+    - rpi_4b
